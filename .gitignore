@@ -1,0 +1,25 @@
+# دیتاست خام
+data/
+
+# کش و فایل‌های موقت پایتون
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# محیط‌های مجازی
+.venv/
+venv/
+env/
+
+# تنظیمات IDEها و سیستم‌عامل
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# نوت‌بوک‌های تست موقت
+.ipynb_checkpoints/
+
+# وزن‌های مدل (سنگین هستند؛ فقط metrics.csv و config.json در Git بماند)
+results/**/*.pt
+results/**/*.pth
