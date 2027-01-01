@@ -1,0 +1,4 @@
+config_group,num_seeds,seeds,val_loss_mean,val_loss_std,val_acc_mean_%,val_acc_std_%,test_loss_mean,test_loss_std,test_acc_mean_%,test_acc_std_%
+sgd_step_lr0.01_s10_g0.2,3,"42,123,2026",0.2888,0.002,90.35,0.07,0.286,0.0041,90.09,0.17
+sgd_fixed_lr0.01,3,"42,123,2026",0.2991,0.0051,89.34,0.24,0.2975,0.0102,89.05,0.47
+sgd_plateau_lr0.03_p5_f0.2,3,"42,123,2026",0.3067,0.0075,89.66,1.11,0.3013,0.0083,89.82,0.53

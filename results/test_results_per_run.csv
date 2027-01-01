@@ -1,0 +1,10 @@
+exp_name,group,optimizer,scheduler,lr,seed,best_epoch,best_val_loss,best_val_acc,test_loss,test_acc
+sgd_fixed_lr0.01_seed123,sgd_fixed_lr0.01,sgd,fixed,0.01,123,7,0.296176,0.896095,0.291285,0.895143
+sgd_fixed_lr0.01_seed2026,sgd_fixed_lr0.01,sgd,fixed,0.01,2026,7,0.304974,0.891429,0.309323,0.88581
+sgd_fixed_lr0.01_seed42,sgd_fixed_lr0.01,sgd,fixed,0.01,42,6,0.296152,0.892571,0.291904,0.890476
+sgd_plateau_lr0.03_seed123_p5_f0.2,sgd_plateau_lr0.03_p5_f0.2,sgd,plateau,0.03,123,12,0.299321,0.909429,0.296682,0.904286
+sgd_plateau_lr0.03_seed2026_p5_f0.2,sgd_plateau_lr0.03_p5_f0.2,sgd,plateau,0.03,2026,9,0.314256,0.891048,0.310959,0.894571
+sgd_plateau_lr0.03_seed42_p5_f0.2,sgd_plateau_lr0.03_p5_f0.2,sgd,plateau,0.03,42,7,0.306551,0.889429,0.296346,0.895619
+sgd_step_lr0.01_seed123_s10_g0.2,sgd_step_lr0.01_s10_g0.2,sgd,step,0.01,123,11,0.28962,0.904286,0.285916,0.90019
+sgd_step_lr0.01_seed2026_s10_g0.2,sgd_step_lr0.01_s10_g0.2,sgd,step,0.01,2026,12,0.290124,0.903238,0.290182,0.899619
+sgd_step_lr0.01_seed42_s10_g0.2,sgd_step_lr0.01_s10_g0.2,sgd,step,0.01,42,11,0.286518,0.902952,0.282018,0.902857

@@ -1,0 +1,162 @@
+{
+  "per_run": [
+    {
+      "exp_name": "sgd_fixed_lr0.01_seed123",
+      "group": "sgd_fixed_lr0.01",
+      "optimizer": "sgd",
+      "scheduler": "fixed",
+      "lr": 0.01,
+      "seed": 123,
+      "best_epoch": 7,
+      "best_val_loss": 0.296176,
+      "best_val_acc": 0.896095,
+      "test_loss": 0.291285,
+      "test_acc": 0.895143
+    },
+    {
+      "exp_name": "sgd_fixed_lr0.01_seed2026",
+      "group": "sgd_fixed_lr0.01",
+      "optimizer": "sgd",
+      "scheduler": "fixed",
+      "lr": 0.01,
+      "seed": 2026,
+      "best_epoch": 7,
+      "best_val_loss": 0.304974,
+      "best_val_acc": 0.891429,
+      "test_loss": 0.309323,
+      "test_acc": 0.88581
+    },
+    {
+      "exp_name": "sgd_fixed_lr0.01_seed42",
+      "group": "sgd_fixed_lr0.01",
+      "optimizer": "sgd",
+      "scheduler": "fixed",
+      "lr": 0.01,
+      "seed": 42,
+      "best_epoch": 6,
+      "best_val_loss": 0.296152,
+      "best_val_acc": 0.892571,
+      "test_loss": 0.291904,
+      "test_acc": 0.890476
+    },
+    {
+      "exp_name": "sgd_plateau_lr0.03_seed123_p5_f0.2",
+      "group": "sgd_plateau_lr0.03_p5_f0.2",
+      "optimizer": "sgd",
+      "scheduler": "plateau",
+      "lr": 0.03,
+      "seed": 123,
+      "best_epoch": 12,
+      "best_val_loss": 0.299321,
+      "best_val_acc": 0.909429,
+      "test_loss": 0.296682,
+      "test_acc": 0.904286
+    },
+    {
+      "exp_name": "sgd_plateau_lr0.03_seed2026_p5_f0.2",
+      "group": "sgd_plateau_lr0.03_p5_f0.2",
+      "optimizer": "sgd",
+      "scheduler": "plateau",
+      "lr": 0.03,
+      "seed": 2026,
+      "best_epoch": 9,
+      "best_val_loss": 0.314256,
+      "best_val_acc": 0.891048,
+      "test_loss": 0.310959,
+      "test_acc": 0.894571
+    },
+    {
+      "exp_name": "sgd_plateau_lr0.03_seed42_p5_f0.2",
+      "group": "sgd_plateau_lr0.03_p5_f0.2",
+      "optimizer": "sgd",
+      "scheduler": "plateau",
+      "lr": 0.03,
+      "seed": 42,
+      "best_epoch": 7,
+      "best_val_loss": 0.306551,
+      "best_val_acc": 0.889429,
+      "test_loss": 0.296346,
+      "test_acc": 0.895619
+    },
+    {
+      "exp_name": "sgd_step_lr0.01_seed123_s10_g0.2",
+      "group": "sgd_step_lr0.01_s10_g0.2",
+      "optimizer": "sgd",
+      "scheduler": "step",
+      "lr": 0.01,
+      "seed": 123,
+      "best_epoch": 11,
+      "best_val_loss": 0.28962,
+      "best_val_acc": 0.904286,
+      "test_loss": 0.285916,
+      "test_acc": 0.90019
+    },
+    {
+      "exp_name": "sgd_step_lr0.01_seed2026_s10_g0.2",
+      "group": "sgd_step_lr0.01_s10_g0.2",
+      "optimizer": "sgd",
+      "scheduler": "step",
+      "lr": 0.01,
+      "seed": 2026,
+      "best_epoch": 12,
+      "best_val_loss": 0.290124,
+      "best_val_acc": 0.903238,
+      "test_loss": 0.290182,
+      "test_acc": 0.899619
+    },
+    {
+      "exp_name": "sgd_step_lr0.01_seed42_s10_g0.2",
+      "group": "sgd_step_lr0.01_s10_g0.2",
+      "optimizer": "sgd",
+      "scheduler": "step",
+      "lr": 0.01,
+      "seed": 42,
+      "best_epoch": 11,
+      "best_val_loss": 0.286518,
+      "best_val_acc": 0.902952,
+      "test_loss": 0.282018,
+      "test_acc": 0.902857
+    }
+  ],
+  "summary": [
+    {
+      "config_group": "sgd_step_lr0.01_s10_g0.2",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "val_loss_mean": 0.2888,
+      "val_loss_std": 0.002,
+      "val_acc_mean_%": 90.35,
+      "val_acc_std_%": 0.07,
+      "test_loss_mean": 0.286,
+      "test_loss_std": 0.0041,
+      "test_acc_mean_%": 90.09,
+      "test_acc_std_%": 0.17
+    },
+    {
+      "config_group": "sgd_fixed_lr0.01",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "val_loss_mean": 0.2991,
+      "val_loss_std": 0.0051,
+      "val_acc_mean_%": 89.34,
+      "val_acc_std_%": 0.24,
+      "test_loss_mean": 0.2975,
+      "test_loss_std": 0.0102,
+      "test_acc_mean_%": 89.05,
+      "test_acc_std_%": 0.47
+    },
+    {
+      "config_group": "sgd_plateau_lr0.03_p5_f0.2",
+      "num_seeds": 3,
+      "seeds": "42,123,2026",
+      "val_loss_mean": 0.3067,
+      "val_loss_std": 0.0075,
+      "val_acc_mean_%": 89.66,
+      "val_acc_std_%": 1.11,
+      "test_loss_mean": 0.3013,
+      "test_loss_std": 0.0083,
+      "test_acc_mean_%": 89.82,
+      "test_acc_std_%": 0.53
+    }
+  ]
+}
