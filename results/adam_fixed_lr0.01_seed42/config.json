@@ -1,0 +1,36 @@
+{
+  "exp_name": "adam_fixed_lr0.01_seed42",
+  "device": "cuda",
+  "args": {
+    "exp_name": null,
+    "optimizer": "adam",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "scheduler": "fixed",
+    "step_size": 15,
+    "gamma": 0.2,
+    "eta_min": 1e-05,
+    "warmup_epochs": 5,
+    "patience": 5,
+    "factor": 0.2,
+    "epochs": 50,
+    "batch_size": 128,
+    "dropout": 0.0,
+    "seed": 42,
+    "split_seed": 42,
+    "data_dir": "./data",
+    "results_dir": "./results"
+  },
+  "data_meta": {
+    "train_size": 49000,
+    "val_size": 10500,
+    "test_size": 10500,
+    "train_mean": 0.285918,
+    "train_std": 0.352754,
+    "split_seed": 42
+  },
+  "best_epoch": 12,
+  "best_val_loss": 0.356429,
+  "best_val_acc": 0.874667
+}
